@@ -1,0 +1,46 @@
+.combo-box {
+    -fx-border-width: 1.0px;
+    -fx-border-style: solid inside; 
+    -fx-border-color: #FFFFFF; 
+    -fx-background-color: #333333;
+}
+
+.combo-box .arrow-button {
+    -fx-background-color: #333333;
+    -fx-border-style: solid inside; 
+}
+
+.combo-box .list-cell {
+   -fx-text-fill: #FFFFFF;
+   -fx-background-color: #333333;
+}
+
+.combo-box-popup .list-view .list-cell:selected {
+    -fx-text-fill: #333333; 
+    -fx-background-color: #FFFFFF;    
+}
+
+/* Target the thumb of the vertical scrollbar within a ComboBox */
+.combo-box .scroll-bar:vertical > .thumb {
+    -fx-background-color: #808080; 
+}
+
+/* Target the track of the vertical scrollbar */
+.combo-box .scroll-bar:vertical > .track {
+    -fx-background-color: #333333;
+    -fx-border-color: #FFFFFF;
+    
+}
+
+/* Style the buttons (up/down arrows) */
+.combo-box .scroll-bar:vertical > .increment-button, 
+.combo-box .scroll-bar:vertical > .decrement-button {
+    -fx-background-color: #333333;
+    -fx-padding: 5;
+}
+
+/* Style the arrows within the buttons */
+.combo-box .scroll-bar:vertical > .increment-button > .increment-arrow, 
+.combo-box .scroll-bar:vertical > .decrement-button > .decrement-arrow {
+    -fx-background-color: #333333; 
+}
